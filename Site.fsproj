@@ -27,7 +27,7 @@
     <PackageReference Include="MarkdigExtensions.UrlRewriter" Version="1.0.0" />
     <PackageReference Include="NetCoreVersions" Version="3.0.0" />
     <PackageReference Include="Nett" Version="0.15.0" />
-    <PackageReference Include="YamlDotNet" Version="12.0.2" />
+    <PackageReference Include="YamlDotNet" Version="18.1.2" />
   </ItemGroup>
 
 </Project>
